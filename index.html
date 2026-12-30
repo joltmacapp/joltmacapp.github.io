@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c5ccfa">
+  <title>Jolt for Mac — Shake up your Mac.</title>
+  <meta name="description" content="Shake your mouse to bring shortcuts to your cursor. Explore the ring, Keys as Mouse, Auto Clicker and custom drawing gestures. Try Jolt for Mac free for 7 days.">
+  <link rel="icon" href="media/icon.png">
+  <link rel="preload" href="media/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="media/alps.webp" as="image">
+  <link rel="stylesheet" href="jolt.css?v=buy2">
+  <noscript>
+    <style>
+      .instrument,.steps,.studio,.swatch,.personalise fieldset,.rail,#menu,footer button,.testpad{display:none}
+      .stage,.personalise,.pinned,.lines{height:auto;display:block}
+      .stage{padding-top:22svh}
+      .pinned{padding:5rem 0}
+      .story{padding:0;margin:auto}
+      .lines>div{visibility:visible;opacity:1;margin:2rem auto}
+      .personalise{padding-block:4rem}
+      @media(max-width:800px){#links{display:none}}
+    </style>
+  </noscript>
+</head>
+<body>
+<svg class="library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="text" viewBox="0 0 24 24"><path d="M3 8V5h12v3M9 5v14M6 19h6M17 4h4m-2 0v16m-2 0h4"/></symbol>
+  <symbol id="clicks" viewBox="0 0 24 24"><path d="M12 12 21 15l-4 1.8L15 21zM12 3v3M3 12h3M5 5l2 2M19 5l-2 2M5 19l2-2"/></symbol>
+  <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.46.7c.15 1.6-.65 3.08-1.57 4.05-.98 1.05-2.52 1.82-3.98 1.71-.17-1.5.67-3.02 1.57-3.98C14.53 1.37 16.18.67 17.46.7Zm3.63 7.9a5.29 5.29 0 0 0-2.62 4.53c.03 3.54 3.1 4.66 3.17 4.69-.03.09-.52 1.79-1.7 3.48-1 1.4-2 2.89-3.6 2.88-1.58.04-2.07-.94-3.9-.94-1.79 0-2.44.92-3.91.97-1.55.05-2.68-1.54-3.67-2.92-2-2.87-3.5-8.24-1.48-11.74 1.01-1.74 2.85-2.82 4.81-2.86 1.49-.03 2.9 1 3.83 1 .91 0 2.63-1.23 4.45-1.05.77.02 2.94.3 4.62 1.96Z" transform="translate(0 -.4) scale(.99)"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4.8" d="M7 4.8v14.4M17 4.8v14.4"/></symbol>
+  <symbol id="arrowhead" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-width="3"/></symbol>
+  <symbol id="pointer" viewBox="0 0 37 48"><path d="M3.3 2.5 34 25.7 20.2 27.8 29 42.1 21.3 46.3 13.3 31.2 3.5 41Z" fill="#101120" stroke="white" stroke-width="3.5" stroke-linejoin="round"/></symbol>
+  <symbol id="apps" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><rect x="2" y="2" width="8.5" height="8.5" rx="2.4"/><rect x="13.5" y="2" width="8.5" height="8.5" rx="2.4"/><rect x="2" y="13.5" width="8.5" height="8.5" rx="2.4"/><rect x="13.5" y="13.5" width="8.5" height="8.5" rx="2.4"/></g></symbol>
+  <symbol id="shot" viewBox="0 0 24 24"><path d="M6.5 2H4Q2 2 2 4v2.5m15.5-4.5H20q2 0 2 2v2.5M2 17.5V20q0 2 2 2h2.5m11 0H20q2 0 2-2v-2.5"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M4 10q0-2 2-2h2l1.4-2h5L16 8h2q2 0 2 2v6q0 2-2 2H6q-2 0-2-2Zm4.6 2.7a3.4 3.4 0 1 0 6.8 0 3.4 3.4 0 1 0-6.8 0Z"/><circle cx="12" cy="12.7" r="2.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="music" viewBox="0 0 24 24"><path d="M9.3 18V5L21 2.4v13.1M10 7.1l10.1-2.2"/><g stroke="none" fill="currentColor"><ellipse cx="6.4" cy="18.5" rx="3.9" ry="3.1" transform="rotate(-18 6 18)"/><ellipse cx="18.05" cy="16.1" rx="3.9" ry="3.1" transform="rotate(-18 18 16)"/></g></symbol>
+  <symbol id="colour" viewBox="0 0 24 24"><path d="m13 8-8 8-.4 2.5-2 2.5 1 1 3-2 2-.3 8-8M11.5 6.5l6.4 6.4"/><path d="m14 8.7 5-5a2.05 2.05 0 0 1 2.8 3l-5 5z" fill="currentColor"/></symbol>
+  <symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="13.6" r="8.5"/><path d="M10 1.8h4M12 2v3m0 8.7 3.4-4.9M18 7l2.1-2.1"/></symbol>
+  <symbol id="tray" viewBox="0 0 24 24"><path d="M2 13l3.8-8H18l4 8v6H2zm0 0h6l1.8 2.8h4.4L16 13h6"/></symbol>
+  <symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6.5h8M8 11h.1m3.9 0h.1m3.9 0h.1M8 14.5h.1m3.9 0h.1m3.9 0h.1M8 18h.1m3.9 0h.1m3.9 0h.1" stroke-width="2.1"/></symbol>
+  <symbol id="folder" viewBox="0 0 24 24"><path d="M1.2 8V6q0-2 2-2h6l2.4 2.5h9.2q2 0 2 1.5zm0 1.3h21.6V18q0 2-2 2H3.2q-2 0-2-2Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path d="M3 10v4m4.5-8v12M12 2v20m4.5-17v14M21 9v6"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M2 5v14l10-7V5l10 7-10 7v-7z" fill="currentColor"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M4 18a10 10 0 1 1 16 0M7 16a6.5 6.5 0 1 1 10 0M10 14a3 3 0 1 1 4 0M12 15l-4 6h8z"/></symbol>
+  <symbol id="shuffle" viewBox="0 0 24 24"><path d="M21 10a9 9 0 0 0-15.5-4L3 9m0-5v5h5m-5 5a9 9 0 0 0 15.5 4l2.5-3m0 5v-5h-5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 5L19 7"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="frame" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Jolt home"><img src="media/icon.png" alt="" width="40" height="40">Jolt</a>
+    <div id="links">
+      <a href="#top" aria-current="location">Overview</a>
+      <a href="#features">Tour</a>
+      <a href="#tools">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions"><a class="buy btn frost" role="link" aria-disabled="true">Buy · Soon</a>
+      <a class="btn dark" data-dl href="https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg"><svg aria-hidden="true"><use href="#apple"/></svg>Download</a>
+      <button type="button" id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section id="top">
+    <div class="landscape"></div>
+    <div class="frame stage">
+      <div class="hero-copy">
+        <h1>Shake up<br>your Mac.</h1>
+        <p>Bring your apps, files and shortcuts to your cursor with a quick shake of your mouse.</p>
+        <div class="calls">
+          <a class="btn dark" data-dl href="https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
+          <a class="buy btn frost" role="link" aria-disabled="true">Buy · Soon</a>
+        </div>
+        <p class="terms">7-day free trial <span>·</span> US $4.99 once <span>·</span> macOS 13+</p>
+      </div>
+      <div class="instrument">
+        <div class="halo"></div>
+        <div class="dial live" role="group" aria-label="Interactive Jolt ring. Select an action to preview it.">
+          <div class="glass"></div>
+          <div class="rim"></div>
+          <div class="dial-face">
+            <div class="hub"><div class="record"></div><div class="preview" aria-hidden="true"></div></div>
+            <button type="button" aria-label="Apps" data-icon="apps" style="--angle:0deg"></button>
+            <button type="button" aria-label="Screenshot" data-icon="shot" style="--angle:45deg"></button>
+            <button type="button" aria-label="Music" data-icon="music" style="--angle:90deg"></button>
+            <button type="button" aria-label="Colour picker" data-icon="colour" style="--angle:135deg"></button>
+            <button type="button" aria-label="Focus timer" data-icon="time" style="--angle:180deg"></button>
+            <button type="button" aria-label="File tray" data-icon="tray" style="--angle:225deg"></button>
+            <button type="button" aria-label="Calculator" data-icon="calc" style="--angle:270deg"></button>
+            <button type="button" aria-label="Folders" data-icon="folder" style="--angle:315deg"></button>
+          </div>
+          <svg aria-hidden="true" class="pointer"><use href="#pointer"/></svg>
+          <span class="bubble" aria-live="polite">Screenshot</span>
+        </div>
+      </div>
+    </div>
+    <a href="#features" class="explore"><span class="mouse"></span>Scroll to explore</a>
+  </section>
+
+  <section id="features" aria-label="Product tour">
+    <div class="pinned">
+      <div class="ambient"></div>
+      <div class="story">
+        <div class="steps" role="group" aria-label="Demo scenes">
+          <button type="button" aria-pressed="true" data-step="0"><svg><use href="#circle"/></svg>Ring</button>
+          <button type="button" aria-pressed="false" data-step="1"><svg><use href="#tray"/></svg>Tray</button>
+          <button type="button" aria-pressed="false" data-step="2"><svg><use href="#wave"/></svg>Island</button>
+        </div>
+        <div class="lines">
+          <div><h2>Flick to capture.</h2><p>Shake to open the ring. Flick toward the camera to take a screenshot.</p></div>
+          <div><h2>Drop it in the tray.</h2><p>Shake while dragging to park a file. Convert it to JPG or send it with AirDrop.</p></div>
+          <div><h2>Keep the music close.</h2><p>Hover at the top of your screen to skip a song, open a folder or start a focus timer.</p></div>
+        </div>
+      </div>
+      <div class="studio" aria-hidden="true">
+        <div class="hardware">
+          <div class="lid">
+            <div class="screen">
+              <div class="desktop"></div>
+              <div class="menubar"><svg><use href="#apple"/></svg><b>Finder</b> File　 Edit <em>9:41</em></div>
+              <div class="notch"></div>
+              <div class="island">
+                <div class="island-tabs"></div>
+                <div class="music"><div class="thumb"></div><div><b>Afterglow</b><span>Luna Park</span></div>
+                  <svg class="prev"><use href="#next"/></svg><svg><use href="#pause"/></svg><svg><use href="#next"/></svg>
+                </div>
+                <div class="seek"><i></i></div>
+              </div>
+              <div class="mini-ring"></div>
+              <div class="flash"></div>
+              <div class="file-panel">
+                <div>Tray <svg><use href="#close"/></svg></div>
+                <div class="zones"><span><svg><use href="#tray"/></svg>Add to Tray</span><span><svg><use href="#drop"/></svg>AirDrop</span></div>
+                <div class="files"><i></i>Screenshot.png <svg><use href="#shuffle"/></svg></div>
+                <div class="files jpg"><i></i>Screenshot.jpg <svg><use href="#check"/></svg></div>
+              </div>
+              <div class="capture"></div>
+              <svg class="mock-cursor"><use href="#pointer"/></svg>
+            </div>
+          </div>
+          <div class="deck"><div class="keys"></div><div class="trackpad"></div><div class="lip"></div></div>
+        </div>
+        <div class="shadow"></div>
+      </div>
+      <div class="rail" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <section class="frame toolkit" id="tools" aria-labelledby="tool-title">
+    <h2 id="tool-title">Keys, clicks and gestures.</h2>
+    <p class="tools-lead">Try a shortcut, run six clicks or preview a gesture. Each demo stays on this page.</p>
+    <div class="tool-grid">
+      <article>
+        <button class="testpad mapping" id="simulate-key" aria-label="Try Keys as Mouse. Simulate Option and period for a right-click." type="button">
+          <span class="caps" aria-hidden="true"><kbd><b>⌥</b>option</kbd><kbd><b>&gt;</b>.</kbd></span>
+          <span class="context-popup" aria-hidden="true"><span>Open</span><span>Get Info</span><span>Rename</span></span>
+          <span class="testlabel">Try right-click</span>
+        </button>
+        <h3>Keys as Mouse</h3>
+        <p>Turn a keyboard shortcut into a left, right, middle or double click wherever your pointer is. Set a different shortcut for each app in Settings under Keys.</p>
+      </article>
+      <article>
+        <button class="testpad repeating" id="simulate-clicks" type="button" aria-label="Run six simulated clicks">
+          <span class="click-target" aria-hidden="true"><b>0</b><svg><use href="#pointer"/></svg></span>
+          <span class="testlabel">Run 6 clicks</span>
+        </button>
+        <h3>Auto Clicker</h3>
+        <p>Start from the ring or a hotkey. Repeat clicks, double-clicks or holds at your own pace. Set a time or click limit, or press Escape to stop.</p>
+      </article>
+      <article>
+        <button class="testpad drawing" id="simulate-shape" type="button" aria-label="Preview the next shape and its action">
+          <svg class="sketch" viewBox="0 0 200 115" aria-hidden="true">
+            <path pathLength="1" d="M100 10a47 47 0 1 1-.01 0"/><path pathLength="1" d="M100 10a47 47 0 1 1-.01 0"/>
+          </svg>
+          <span class="gesture-effect">Circle · Open the ring</span>
+          <span class="testlabel">Try next shape</span>
+        </button>
+        <h3>Draw for Action</h3>
+        <p>Hold Control and Option, draw with the pointer, then release. A circle opens the ring. A check skips a track. Teach Jolt your own shapes in Settings under Shapes.</p>
+      </article>
+    </div>
+    <p class="sr-message" aria-live="polite" id="feedback"></p>
+    <section id="ring-actions" aria-labelledby="action-title">
+      <h2 id="action-title">What’s in the ring?</h2>
+      <p class="tools-lead">Shake to open it. Flick, click or use the arrow keys and Return to choose.</p>
+      <ul class="tool-list">
+        <li><svg aria-hidden="true"><use href="#apps"/></svg><div><h3>Custom rings and shortcuts</h3><p>Add apps, files, folders and keystrokes. Arrange up to ten items per ring, group related tools and assign hotkeys to extra rings.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#search"/></svg><div><h3>Type to search</h3><p>Start typing in the open ring to find apps, actions and files indexed by Spotlight.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#shot"/></svg><div><h3>Screenshots and windows</h3><p>Copy a screenshot or save it to your desktop. Snap a window left or right, centre it or fill the screen.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#text"/></svg><div><h3>Selected text</h3><p>Highlight text, then open the ring to change case, count words, look up a definition, hear it aloud or save it to Notes.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#calc"/></svg><div><h3>Calculations and time zones</h3><p>Solve an expression or check the time in another city, then copy the result. Open the calculator for longer calculations.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#music"/></svg><div><h3>Music controls</h3><p>Control Apple Music or Spotify. With Apple Music library search enabled, type “play” and the song title.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#time"/></svg><div><h3>Pomodoro and progress</h3><p>Start or pause a focus session. Track your timer, the song you’re playing or both around the edge of the ring.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#colour"/></svg><div><h3>Colour picker and Mac tools</h3><p>Sample a colour as HEX or RGB, switch Dark Mode, check the camera mirror or clear the clipboard.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#folder"/></svg><div><h3>Finder and recent downloads</h3><p>Jump to Desktop, Documents or Downloads. Add Recent Downloads to open a file straight from its submenu.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#tray"/></svg><div><h3>File tray and sharing</h3><p>Open the tray from the ring, or shake while dragging. Park files, convert images, extract PDF pages or send with AirDrop.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#clicks"/></svg><div><h3>App controls</h3><p>Quit the current app, open Force Quit or jump straight to Jolt settings. Put the actions you use most in their own group.</p></div></li>
+        <li><svg aria-hidden="true"><use href="#circle"/></svg><div><h3>Ring behaviour</h3><p>Adjust shake sensitivity, switch between flick and click, and exclude apps where you want the pointer left alone.</p></div></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="frame personalise" aria-labelledby="personal-title">
+    <div class="swatch"><div id="sample" aria-hidden="true"></div></div>
+    <div class="custom-copy">
+      <h2 id="personal-title">Your ring. <br>Your rules.</h2>
+      <p>Build a ring for editing photos, another for work. Choose your shortcuts, then fine-tune the look. Try it here.</p>
+      <fieldset id="styles"><legend>Style</legend>
+        <label><input type="radio" name="skin" value="glass" checked><span>Glass</span></label>
+        <label><input type="radio" name="skin" value="dark"><span>Dark</span></label>
+        <label><input type="radio" name="skin" value="light"><span>Light</span></label>
+      </fieldset>
+      <fieldset id="colours"><legend>Accent</legend>
+        <label style="--tone:#1675ff"><input type="radio" name="accent" value="#1675ff" aria-label="Blue" checked><span></span></label>
+        <label style="--tone:#8252e8"><input type="radio" name="accent" value="#8252e8" aria-label="Violet"><span></span></label>
+        <label style="--tone:#e94678"><input type="radio" name="accent" value="#e94678" aria-label="Pink"><span></span></label>
+        <label style="--tone:#d65b18"><input type="radio" name="accent" value="#d65b18" aria-label="Orange"><span></span></label>
+        <label style="--tone:#008a76"><input type="radio" name="accent" value="#008a76" aria-label="Teal"><span></span></label>
+      </fieldset>
+    </div>
+  </section>
+  <section id="pricing" class="price">
+    <div class="price-sky"></div>
+    <div class="offer">
+      <img src="media/icon.png" width="106" height="106" alt="">
+      <h2>One payment<span>.</span></h2>
+      <p class="dollars">$4.99</p>
+      <p id="pricing-note">Try every feature free for 7 days. The trial ends without a charge. Checkout is not open yet.</p>
+      <div class="calls">
+        <a data-dl class="btn dark" href="https://github.com/SIR-DIEALOT/jolt-releases/releases/latest/download/Jolt.dmg"><svg><use href="#apple"/></svg>Download for Mac</a>
+        <a class="buy btn frost" role="link" aria-disabled="true">Buy · Soon</a>
+      </div>
+      <a class="instructions" href="#install">How to install Jolt</a> <span aria-hidden="true"> · </span> <a class="instructions" href="refunds.html">5-day refund policy</a>
+    </div>
+  </section>
+  <section class="frame questions" id="faq">
+    <div><h2>Questions?</h2><p><a href="https://github.com/SIR-DIEALOT/jolt-releases/issues">Get help or report a bug</a></p></div>
+    <div class="answers">
+      <details><summary>How do I request a refund?</summary><p>Request a refund within 5 days of purchase. We review each request individually. <a href="refunds.html">Read the policy and request a refund</a> using your Dodo Payments receipt.</p></details>
+      <details id="install"><summary>How do I install Jolt?</summary><p>Open the downloaded DMG and drag Jolt to Applications. Open it from there. The first launch walks you through permissions and lets you adjust how much movement opens your ring. Jolt runs from the menu bar on macOS 13 or later.</p></details>
+      <details id="why"><summary>Why might macOS show a warning?</summary><p>This build uses local signing and hasn’t been notarized by Apple. Check that you downloaded the expected release and trust the developer before you open it. If you’re unsure, leave it closed and contact support.</p></details>
+      <details><summary>Can I use a trackpad or keyboard?</summary><p>Move the pointer side to side with your trackpad or assign a hotkey in Settings. You can also draw a shape while holding Control and Option to run an action.</p></details>
+      <details><summary>What else can I do with the ring?</summary><p>Start typing to find an app or file, check another time zone or solve a calculation. <a href="#ring-actions">Browse ring actions</a> or <a href="#tools">try the keyboard, click and drawing demos</a>.</p></details>
+      <details><summary>Why does Jolt request permissions?</summary><p>Accessibility lets Jolt send shortcuts and manage windows. Input Monitoring is for the Keys as Mouse feature. You can choose whether to allow access to Calendar, Music and folders when you use them.</p></details>
+      <details><summary>What happens after the trial?</summary><p>After seven days, Jolt needs a licence key to unlock. Your settings stay on your Mac. The licence is a one-time purchase.</p></details>
+      <details><summary>How do I get updates?</summary><p>When a release is available, Jolt lets you know. Open Settings and choose Updates to check and install it.</p></details>
+    </div>
+  </section>
+  <section class="frame helpdesk" aria-labelledby="billing">
+    <div><h2 id="billing">Purchase support</h2><p>Jolt for macOS 13+ is a digital download. After purchase, use your licence key in Jolt Settings. There is no recurring charge.</p>
+    <p>You have 5 days from purchase to request a refund. We review each request individually. For help with your licence or a payment, email <a id="contact" href="mailto:aarushn3011@gmail.com">aarushn3011@gmail.com</a>.</p></div>
+    <a class="btn dark" href="refunds.html">Request a refund ↗</a>
+  </section>
+</main>
+<footer class="frame">
+  <a class="logo" href="#top"><img alt="" width="34" height="34" src="media/icon.png">Jolt</a>
+  <div class="policy-links"><a href="refunds.html">Refund policy</a><a href="terms.html">Terms of service</a><a href="privacy.html">Privacy policy</a><a href="contact.html">Contact</a></div>
+</footer>
+<script>
+const BUY_URL = "";
+const EMAIL = "aarushn3011@gmail.com";
+</script>
+<script defer src="jolt.js?v=buy2"></script>
+</body>
+</html>
